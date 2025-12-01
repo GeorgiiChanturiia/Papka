@@ -1,0 +1,1 @@
+{"config":{"lang":["ru"],"separator":"[\\s\\-]+","pipeline":["stopWordFilter"],"fields":{"title":{"boost":1000.0},"text":{"boost":1.0},"tags":{"boost":1000000.0}}},"docs":[{"location":"lol/","title":"\u041f\u0440\u0438\u0432\u0435\u0442","text":""},{"location":"lol/#_2","title":"\u041f\u043e\u043a\u0430","text":""}]}
